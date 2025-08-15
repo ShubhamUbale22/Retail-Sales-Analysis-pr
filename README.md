@@ -1,4 +1,3 @@
-# Retail-Sales-Analysis-pr
 
 # 🛍 Retail Sales Analysis SQL Project
 
